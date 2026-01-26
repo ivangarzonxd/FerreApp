@@ -1251,8 +1251,9 @@ Proyecto educativo para uso académico.
 
 ## ✉️ Contacto
 
-**Profesor:** [Tu nombre]
-**Email:** [tu-email@universidad.edu]
+**Desarrolador:** Ivan Garzon
+**Email:** ivan.garzon@alumnos.ilerna.com
+**github:** ivangarzonxd
 **Curso:** Desarrollo de APIs REST con Python
 
 ---
